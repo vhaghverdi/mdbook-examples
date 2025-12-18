@@ -34,7 +34,7 @@ int main()
 
     JOY_init();
     JOY_setEventHandler(asyncReadInput);
-    SPR_init();
+    SPR_initEx(28);
     
     VDP_setScreenWidth320();
     //versions prior to SGDK 1.80 use TILE_USERINDEX
